@@ -1,7 +1,6 @@
 # TraceLatch 0.4.0-beta.1
 
-A small Python library for checking evidence receipts and stopping repeated subprocess failures. It uses only the standard library. Licensed under MIT; see LICENSE. Live model connectivity has not yet been verified.
-
+A small Python library for checking evidence receipts and stopping repeated subprocess failures. It uses only the standard library. Licensed under MIT; see LICENSE. Live integration with the Codex CLI has been verified using an authenticated model session. Structured JSON output, evidence validation, execution control, and token usage reporting were successfully tested. Semantic correctness still requires human review.
 ## Quick start
 
 Extract the archive into a new directory and open a terminal there. Use Python 3.10 or later (replace python with python3 if needed). No installation, credentials or network are required for these commands.
